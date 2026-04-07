@@ -3,6 +3,9 @@
   "displayName": "Sakura Midnight",
   "description": "Fork of Sakura theme with some purple and blur colors",
   "publisher": "Panesarpbx8",
+  "repository": {
+    "url": "https://github.com/panesardev/sakura-midnight.git"
+  },
   "version": "0.0.2",
   "engines": {
     "vscode": "^1.110.0"
