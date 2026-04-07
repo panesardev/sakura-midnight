@@ -1,0 +1,28 @@
+{
+  "name": "sakura-midnight",
+  "displayName": "Sakura Midnight",
+  "description": "Fork of Sakura theme with some purple and blur colors",
+  "publisher": "Panesarpbx8",
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "keywords": [
+    "sakura",
+    "midnight",
+    "panesar",
+    "panesarpbx8"
+  ],
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Sakura Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Sakura Midnight-color-theme.json"
+      }
+    ]
+  }
+}
