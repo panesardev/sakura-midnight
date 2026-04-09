@@ -778,7 +778,7 @@
       "name": "Tags",
       "scope": "entity.name.tag",
       "settings": {
-        "foreground": "#F25477"
+        "foreground": "#ffa7a6"
       }
     },
     {
@@ -1988,17 +1988,17 @@
     "terminal.ansiBrightBlack": "#666666",
     "terminal.ansiBrightBlue": "#3b8eea",
     "terminal.ansiBrightCyan": "#29b8db",
-    "terminal.ansiBrightGreen": "#23d18b",
-    "terminal.ansiBrightMagenta": "#d670d6",
-    "terminal.ansiBrightRed": "#f14c4c",
+    "terminal.ansiBrightGreen": "#78f9c8",
+    "terminal.ansiBrightMagenta": "#9797ff",
+    "terminal.ansiBrightRed": "#ff9c9c",
     "terminal.ansiBrightWhite": "#e5e5e5",
-    "terminal.ansiBrightYellow": "#f5f543",
+    "terminal.ansiBrightYellow": "#f0f095",
     "terminal.ansiCyan": "#11a8cd",
-    "terminal.ansiGreen": "#0dbc79",
-    "terminal.ansiMagenta": "#bc3fbc",
-    "terminal.ansiRed": "#cd3131",
+    "terminal.ansiGreen": "#78f9c8",
+    "terminal.ansiMagenta": "#9797ff",
+    "terminal.ansiRed": "#ff9c9c",
     "terminal.ansiWhite": "#e5e5e5",
-    "terminal.ansiYellow": "#e5e510",
+    "terminal.ansiYellow": "#f0f095",
     "breadcrumb.background": "#070b11",
     "breadcrumb.foreground": "#606b86",
     "breadcrumb.focusForeground": "#e0e0e0",
